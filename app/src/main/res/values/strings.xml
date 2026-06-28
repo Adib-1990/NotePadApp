@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">NotePad</string>
+    <string name="Updated">Updated ✅</string>
+    <string name="Add_your_title">Please Add your title !!</string>
+    <string name="add">Added ✅</string>
+
+    <string name="title">Title</string>
+    <string name="add_your_description">Please Add your description !!</string>
+    <string name="description">Description</string>
+    <string name="add_time">Add time</string>
+    <string name="add_date">Add Date</string>
+
+</resources>
